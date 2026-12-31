@@ -1,77 +1,46 @@
+# Johan Choez
 
-<h1 align="center">
-  Hola :D, soy <strong>Johan</strong>
-</h1>
-<p align="center">
-  <img src="https://i.redd.it/3ajp00on55r61.gif" width="120px" alt="Hi!">
-</p>
+**Desarrollador full-stack · TypeScript, React, NestJS y PostgreSQL** · Ecuador
 
-<p align="center">
-  <strong>Desarrollador full-stack</strong> con gusto por contribuir, aprender y crear proyectos interesantes 🚀
-</p>
+Construyo aplicaciones web y móviles de punta a punta: modelo de datos, API, interfaz y pruebas. Me interesa sobre todo que los datos sigan siendo correctos cuando varias personas usan el sistema a la vez.
 
----
+[LinkedIn](https://www.linkedin.com/in/johan-choez-suarez-255563381/)
 
-## 🛠️ Sobre mí
+## Proyectos destacados
 
-- 🧠 Interés en desarrollo web, scripting y automatización
-- 🐘 Experiencia con PostgreSQL, sincronización de bases de datos y backend
-- ⚙️ Me encanta colaborar en proyectos abiertos y aprender nuevas tecnologías
-- 🌎 Desde Ecuador
+### [Reservas para restaurantes](https://github.com/Johan2418/MVP---Manejo-de-Restaurantes)
 
----
+NestJS · Next.js · PostgreSQL · Redis
 
-## 🔥 Estadísticas 📊
+Reúne en una sola agenda las reservas que llegan por la web, SMS y WhatsApp. La base de datos impide que dos reservas activas ocupen la misma mesa en el mismo horario, y cada organización ve solo sus propios datos.
 
-<p align="center">
-  <img height="160px" src="https://github-readme-stats-two-iota-96.vercel.app/api?username=Johan2418&show_icons=true&theme=radical" />
-  <img height="160px" src="https://github-readme-stats-two-iota-96.vercel.app/api/top-langs/?username=Johan2418&layout=compact&theme=radical" />
-</p>
+[![Agenda del día con reservas confirmadas y solicitadas](https://raw.githubusercontent.com/Johan2418/MVP---Manejo-de-Restaurantes/main/docs/images/agenda.png)](https://github.com/Johan2418/MVP---Manejo-de-Restaurantes)
 
+### Mano Poderosa: [app móvil](https://github.com/JVinrey/Mano-Dura) y [API](https://github.com/Johan2418/mano-poderosa-api)
 
----
+React Native · Expo · Laravel · PostgreSQL
 
-## 📈 Racha de contribuciones
+Pedidos, inventario y crédito para una tienda de barrio. La app permite preparar pedidos sin conexión, y la API evita que un reintento duplique la reserva. Suman más de 800 pruebas automáticas. Proyecto académico en equipo: hice la API y la mayor parte de la app.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Johan2418&theme=radical" alt="GitHub Streak" />
-</p>
+### Sistema de Titulación: [frontend](https://github.com/Johan2418/Titulacion---Frontend) y [backend](https://github.com/MarlonX-a/Titulacion_backend)
 
----
+React · NestJS · PostgreSQL
 
-## 💼 Proyectos destacados
+Gestiona temas, tutores y documentos de titulación para estudiantes, docentes y administradores. Trabajo en equipo: participo en ambos repositorios.
 
-Aquí algunos de tus proyectos (puedes editarlos si quieres destacar otros):
+### [Del Puerto al Cielo](https://github.com/Johan2418/Supabase-Hackaton) · [Ver demo](https://del-puerto-al-cielo.vercel.app)
 
-- 🔹 **Casa-abierta-Cub-ia-Juego-** – Juego interactivo con JavaScript.  
-- 🔹 **interfaz-humano-computador** – Aplicación web educativa la cual brinda además de la creación de lecciones y clases, un uso de modelos de realidad aumentada 2.5D y 3D.
-- 🔹 **5toA_Proyecto_Autonomo_Apps_Ser_web** – Aplicación web centrada en el manejo de varias tecnologías para la construcción de un Backend elaborado.  
-- 🔹 Otros proyectos con Python, TypeScript y Java que muestran variedad técnica.
+React · Supabase · pgvector · Gemini
 
----
+Cada asistente a un evento describe su proyecto y la aplicación encuentra ideas afines en tiempo real. Hecha en 90 minutos durante el Supabase Builder Day de Manta.
 
-## ⚡ Tecnologías & Herramientas
+## Tecnologías
 
-<p align="center">
-  <!-- Badges dinámicos representativos -->
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-</p>
+| Área | Herramientas |
+|---|---|
+| Frontend y móvil | TypeScript, React, Next.js, React Native, Tailwind CSS |
+| Backend | Node.js, NestJS, PHP, Laravel |
+| Datos | PostgreSQL, Redis, Supabase |
+| Pruebas y entrega | Vitest, Jest, PHPUnit, Docker, GitHub Actions |
 
----
-
-## 📫 Conecta conmigo
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/johan-choez-suarez-255563381/">LinkedIn</a> •
-</p>
-
----
-
-<p align="right">
-  Siempre dispuesto a aprender y adaptarse en todo lo que venga.
-</p>
+También he practicado con Go, Python y Django.
